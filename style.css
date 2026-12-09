@@ -151,13 +151,27 @@ h1 {
   background: #fbf3f1;
 }
 
+body {
+  align-content: start;
+}
+
 @media (max-width: 480px) {
   body {
+    grid-template-columns: 1fr;
     margin: 0;
     min-height: 100vh;
-    border-radius: 0;
+    padding: 24px 16px;
     border: none;
+    border-radius: 0;
     box-shadow: none;
-    padding: 28px 20px;
   }
+
+  h1 { font-size: 1.6rem; }
+
+  #addTaskButton { padding: 12px; }
+
+  #taskList li { gap: 10px; }
+
+  #taskList li button { padding: 8px 12px; }
+}
 }
